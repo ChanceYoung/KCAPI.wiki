@@ -20,3 +20,4 @@ Index.js is basically a router. You specify paths such as "https://www.Hello.com
 
 GUID - globaly unique identifier. 
 
+mysql2 allows you to talk to the mysql database in node.  npm install --save mysql2 is how to get it. 
