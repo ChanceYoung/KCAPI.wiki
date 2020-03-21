@@ -10,6 +10,8 @@ Servers have a request and a response. When I send a request to the server, the 
 
 JSON.stringify() takes an object in javascript and turns it into a string in JSON.
 
+run npm deploy to keep the api up and then work on the frontend
+
 The API creates a middle man where it handles all logic and data and sends out JSON into the aether, which is then picked up by another webserver or service of some kind and is then deciphered, injected, and rendered. 
 
 The point is that mobile, web, native, etc. can call the API and use its business logic with you only having to write it once. 
