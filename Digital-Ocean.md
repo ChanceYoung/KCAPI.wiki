@@ -13,3 +13,7 @@ Create user 'username' Identified by 'password'' -> creates a database user, put
 GRANT ALL ON *,* TO 'Chance"; ->DONT USE THIS ON A REAL PRODUCTION BUILD!!
 
 mysql -u username -p password -> this is to verify we have set that up correctly, and if we have, this should send us to mysql. 
+
+We need to install .env to keep track of those enviroment variables and inject it into the OS. This is done by 
+npm install --save dotenv *note: --save is important for the package.json file. 
+require.('dotenv').config() to set it up properly in the index.js file.
